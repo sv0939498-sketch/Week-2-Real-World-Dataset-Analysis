@@ -1,0 +1,41 @@
+WEEK 2 PROJECT REPORT
+Real-World Dataset Analysis Using Python
+
+1. INTRODUCTION
+This project explores a real-world Titanic passenger dataset using Python. The purpose is to practice data importing, cleaning, exploration, grouping, aggregation, relationship analysis and visualization.
+
+2. TOOLS USED
+- Python
+- Google Colab
+- Pandas
+- NumPy
+- Matplotlib
+
+3. DATASET
+The Titanic dataset is read from the public seaborn-data GitHub repository. It contains passenger information such as survival outcome, passenger class, sex, age, fare, family counts and embarkation point.
+
+4. DATA CLEANING
+The notebook checks missing values and duplicate records. Duplicate rows are removed. Missing age values are filled using the median age. Missing embarkation values are filled using the most frequent embarkation value. The deck column is dropped because it contains a large amount of missing data. The original DataFrame is retained as df and the cleaned copy is named clean.
+
+5. ANALYSIS
+The project filters adult passengers, sorts passengers by fare, groups records by passenger class and sex, and calculates passenger counts, average fares and survival rates. It also compares survival rates across sex and class and calculates correlations among selected numeric variables.
+
+6. VISUALIZATION
+The notebook creates:
+- Passenger age distribution histogram
+- Survival rate by passenger class bar chart
+- Survival rate by sex bar chart
+- Age versus fare scatter plot separated by survival outcome
+
+7. RESULTS
+Run all notebook cells and copy the actual output values into this section:
+- Total records after cleaning: ____________________
+- Overall survival rate: ____________________
+- Survival rate by sex: ____________________
+- Survival rate by passenger class: ____________________
+
+8. CONCLUSION
+The analysis helps identify patterns in passenger survival across demographic and ticket-related variables. These patterns are descriptive associations in a historical dataset and should not be interpreted as proof of causation.
+
+DATA SOURCE
+https://github.com/mwaskom/seaborn-data/blob/master/titanic.csv
